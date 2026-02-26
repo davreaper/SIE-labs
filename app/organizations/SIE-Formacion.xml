@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="ASCII"?>
+<organization:Organization xmlns:organization="http://documentation.bonitasoft.com/organization-xml-schema/1.1">
+  <customUserInfoDefinitions>
+    <customUserInfoDefinition>
+      <name>Delegado</name>
+      <description></description>
+    </customUserInfoDefinition>
+  </customUserInfoDefinitions>
+  <users>
+    <user userName="mayte">
+      <firstName>Mayte</firstName>
+      <lastName>Campos</lastName>
+      <manager></manager>
+      <personalData/>
+      <professionalData>
+        <email>maytesita@gmail.com</email>
+      </professionalData>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues>
+        <customUserInfoValue>
+          <name>Delegado</name>
+          <value></value>
+        </customUserInfoValue>
+      </customUserInfoValues>
+    </user>
+    <user userName="javier">
+      <firstName>Javier</firstName>
+      <lastName>P&#xe9;rez</lastName>
+      <title>Sr</title>
+      <personalData/>
+      <professionalData>
+        <email>javiersito@gmail.com</email>
+      </professionalData>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues>
+        <customUserInfoValue>
+          <name>Delegado</name>
+          <value></value>
+        </customUserInfoValue>
+      </customUserInfoValues>
+    </user>
+    <user userName="fernando">
+      <firstName>Fernando</firstName>
+      <lastName>Mbappe</lastName>
+      <title>Sr</title>
+      <personalData/>
+      <professionalData>
+        <email>fernandito@gmail.com</email>
+      </professionalData>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues>
+        <customUserInfoValue>
+          <name>Delegado</name>
+          <value></value>
+        </customUserInfoValue>
+      </customUserInfoValues>
+    </user>
+    <user userName="fermin">
+      <firstName>Ferm&#xed;n</firstName>
+      <lastName>Augusto</lastName>
+      <title>Sr</title>
+      <personalData/>
+      <professionalData>
+        <email>ferminsito@gmail.com</email>
+      </professionalData>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues>
+        <customUserInfoValue>
+          <name>Delegado</name>
+          <value></value>
+        </customUserInfoValue>
+      </customUserInfoValues>
+    </user>
+    <user userName="lola">
+      <firstName>Lola</firstName>
+      <lastName>Luis</lastName>
+      <title>Sra</title>
+      <personalData/>
+      <professionalData>
+        <email>lolalolita@gmail.com</email>
+      </professionalData>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues>
+        <customUserInfoValue>
+          <name>Delegado</name>
+          <value></value>
+        </customUserInfoValue>
+      </customUserInfoValues>
+    </user>
+    <user userName="carlos">
+      <firstName>Carlos</firstName>
+      <lastName>Mart&#xed;n</lastName>
+      <title>Sr</title>
+      <personalData/>
+      <professionalData>
+        <email>carlitos@gmail.com</email>
+      </professionalData>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues>
+        <customUserInfoValue>
+          <name>Delegado</name>
+          <value>si</value>
+        </customUserInfoValue>
+      </customUserInfoValues>
+    </user>
+    <user userName="mar&#xed;a">
+      <firstName>Mar&#xed;a</firstName>
+      <lastName>Mel</lastName>
+      <title>Sra</title>
+      <personalData/>
+      <professionalData>
+        <email>marita@gmail.com</email>
+      </professionalData>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues>
+        <customUserInfoValue>
+          <name>Delegado</name>
+          <value></value>
+        </customUserInfoValue>
+      </customUserInfoValues>
+    </user>
+    <user userName="elena">
+      <firstName>Elena</firstName>
+      <lastName>S&#xe1;nchez</lastName>
+      <title>Sra</title>
+      <personalData/>
+      <professionalData>
+        <email>elenita@gmail.com</email>
+      </professionalData>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues>
+        <customUserInfoValue>
+          <name>Delegado</name>
+          <value></value>
+        </customUserInfoValue>
+      </customUserInfoValues>
+    </user>
+    <user userName="antonio">
+      <firstName>Antonio</firstName>
+      <lastName>Ruiz</lastName>
+      <title>Sr</title>
+      <personalData/>
+      <professionalData>
+        <email>antonito@gmail.com</email>
+      </professionalData>
+      <password encrypted="false">bpm</password>
+      <customUserInfoValues>
+        <customUserInfoValue>
+          <name>Delegado</name>
+          <value></value>
+        </customUserInfoValue>
+      </customUserInfoValues>
+    </user>
+  </users>
+  <roles>
+    <role name="Instructor">
+      <displayName>Instructor</displayName>
+    </role>
+    <role name="Alumno">
+      <displayName>Alumno</displayName>
+    </role>
+    <role name="Director">
+      <displayName>Director</displayName>
+    </role>
+    <role name="Tesorero">
+      <displayName>Tesorero</displayName>
+    </role>
+  </roles>
+  <groups>
+    <group name="SIE">
+      <displayName>SIE</displayName>
+    </group>
+  </groups>
+  <memberships>
+    <membership>
+      <userName>antonio</userName>
+      <roleName>Alumno</roleName>
+      <groupName>SIE</groupName>
+    </membership>
+    <membership>
+      <userName>carlos</userName>
+      <roleName>Alumno</roleName>
+      <groupName>SIE</groupName>
+    </membership>
+    <membership>
+      <userName>elena</userName>
+      <roleName>Alumno</roleName>
+      <groupName>SIE</groupName>
+    </membership>
+    <membership>
+      <userName>fermin</userName>
+      <roleName>Instructor</roleName>
+      <groupName>SIE</groupName>
+    </membership>
+    <membership>
+      <userName>fernando</userName>
+      <roleName>Instructor</roleName>
+      <groupName>SIE</groupName>
+    </membership>
+    <membership>
+      <userName>javier</userName>
+      <roleName>Tesorero</roleName>
+      <groupName>SIE</groupName>
+    </membership>
+    <membership>
+      <userName>lola</userName>
+      <roleName>Instructor</roleName>
+      <groupName>SIE</groupName>
+    </membership>
+    <membership>
+      <userName>mar&#xed;a</userName>
+      <roleName>Alumno</roleName>
+      <groupName>SIE</groupName>
+    </membership>
+    <membership>
+      <userName>mayte</userName>
+      <roleName>Director</roleName>
+      <groupName>SIE</groupName>
+    </membership>
+  </memberships>
+</organization:Organization>
